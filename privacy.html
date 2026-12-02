@@ -9,14 +9,24 @@
     content="Privacy Policy and data governance for Lally Computers (Supreme Infosys), 5-A, Sodhi Nagar, Moga, Punjab.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://lallycomputers.vercel.app/privacy">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0D0D0F">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261202-1">
+  <script>
+    try {
+      var saved = localStorage.getItem('lally_apple_theme');
+      if (saved === 'light' || saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', saved);
+        var tc = document.querySelector('meta[name="theme-color"]');
+        if (tc) tc.setAttribute('content', saved === 'light' ? '#F4F4F6' : '#0D0D0F');
+      }
+    } catch(e) {}
+  </script>
   <style>
     .legal-container {
       max-width: 860px;

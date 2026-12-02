@@ -9,7 +9,7 @@
     content="Lally Computers (Supreme Infosys) in Sodhi Nagar, Moga: shop new and tested pre-owned laptops with 25-point lab reports, custom PCs, components, accessories, and chip-level repairs.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://lallycomputers.vercel.app/">
-  <meta name="theme-color" content="#0B0D10">
+  <meta name="theme-color" content="#0D0D0F">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -102,16 +102,15 @@
     <link rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap">
   </noscript>
-  <link rel="stylesheet" href="css/styles.css?v=20261128-2">
+  <link rel="stylesheet" href="css/styles.css?v=20261202-1">
 
   <script>
     try {
       var saved = localStorage.getItem('lally_apple_theme');
-      if (saved) {
-        document.documentElement.setAttribute('data-theme', saved);
-      } else {
-        document.documentElement.setAttribute('data-theme', 'dark');
-      }
+      var activeTheme = saved || 'dark';
+      document.documentElement.setAttribute('data-theme', activeTheme);
+      var metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute('content', activeTheme === 'light' ? '#F4F4F6' : '#0D0D0F');
     } catch (e) { }
   </script>
 </head>
@@ -938,7 +937,7 @@
             <span class="review-author">Anmol Saini</span>
             <span class="review-time">1 day ago</span>
           </div>
-          <h4 class="review-headline">THE BEST IN MOGA</h4>
+          <h3 class="review-headline">THE BEST IN MOGA</h3>
           <p class="review-body">Lally Computers is by far the best store in Moga for genuine laptops and custom builds.
             Transparent testing with 25-point reports and honest pricing.</p>
           <div class="review-reply-box">
@@ -969,7 +968,7 @@
             <span class="review-author">Brar Balli</span>
             <span class="review-time">2 days ago</span>
           </div>
-          <h4 class="review-headline">REGULAR CUSTOMER SINCE 2008</h4>
+          <h3 class="review-headline">REGULAR CUSTOMER SINCE 2008</h3>
           <p class="review-body">We are regular customers from 2008. Very good service, honest pricing, and they stand
             behind every machine sold. Best laptop experience in Punjab.</p>
           <div class="review-reply-box">
@@ -1000,7 +999,7 @@
             <span class="review-author">Lovepreet Ramghariya</span>
             <span class="review-time">3 days ago</span>
           </div>
-          <h4 class="review-headline">BEST CHIP-LEVEL REPAIR &amp; GST BILL</h4>
+          <h3 class="review-headline">BEST CHIP-LEVEL REPAIR &amp; GST BILL</h3>
           <p class="review-body">Best price with GST Bill. Unmatched for after-sale service and chip-level motherboard
             repair in Sodhi Nagar. Got my dead ThinkPad motherboard fixed same day!</p>
           <div class="review-reply-box">
@@ -1031,7 +1030,7 @@
             <span class="review-author">Gurpreet Brar</span>
             <span class="review-time">4 days ago</span>
           </div>
-          <h4 class="review-headline">EXCELLENT CUSTOM PC BUILD</h4>
+          <h3 class="review-headline">EXCELLENT CUSTOM PC BUILD</h3>
           <p class="review-body">Got a custom liquid-cooled RTX 4070 rig built here. Flawless cable management, original
             warranties, stress-tested before handover. Truly professional.</p>
           <div class="review-reply-box">
@@ -1062,7 +1061,7 @@
             <span class="review-author">Harmanpreet Singh Gill</span>
             <span class="review-time">5 days ago</span>
           </div>
-          <h4 class="review-headline">GENUINE MACBOOK &amp; HONEST PRICING</h4>
+          <h3 class="review-headline">GENUINE MACBOOK &amp; HONEST PRICING</h3>
           <p class="review-body">Purchased a MacBook Air M2 for my college studies. They checked battery cycle count in front of me and transferred my data free of cost. Highly recommended in Moga.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1092,7 +1091,7 @@
             <span class="review-author">Davinder Kumar Sharma</span>
             <span class="review-time">1 week ago</span>
           </div>
-          <h4 class="review-headline">RELIABLE OFFICE IT &amp; MONITORS</h4>
+          <h3 class="review-headline">RELIABLE OFFICE IT &amp; MONITORS</h3>
           <p class="review-body">Supplied 8 Dell desktop setups and 144Hz IPS monitors for our accounting firm. Fast installation, proper GST input credit invoices, and immediate technical support.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1122,7 +1121,7 @@
             <span class="review-author">Simran Kaur</span>
             <span class="review-time">1 week ago</span>
           </div>
-          <h4 class="review-headline">EXCELLENT SERVICE &amp; GENUINE PARTS</h4>
+          <h3 class="review-headline">EXCELLENT SERVICE &amp; GENUINE PARTS</h3>
           <p class="review-body">My HP laptop screen broke right before my online exams. They replaced the IPS panel within 2 hours with original warranty. Very polite and knowledgeable staff.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1152,7 +1151,7 @@
             <span class="review-author">Manjinder Singh Dhillon</span>
             <span class="review-time">2 weeks ago</span>
           </div>
-          <h4 class="review-headline">BEST SECOND-HAND LAPTOPS</h4>
+          <h3 class="review-headline">BEST SECOND-HAND LAPTOPS</h3>
           <p class="review-body">Bought a ThinkPad T480 in pristine condition. Zero heating issues, genuine dual batteries with 8+ hours backup, and full diagnostic report provided. Best value in Punjab.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1182,7 +1181,7 @@
             <span class="review-author">Anmol Saini</span>
             <span class="review-time">1 day ago</span>
           </div>
-          <h4 class="review-headline">THE BEST IN MOGA</h4>
+          <h3 class="review-headline">THE BEST IN MOGA</h3>
           <p class="review-body">Lally Computers is by far the best store in Moga for genuine laptops and custom builds.
             Transparent testing with 25-point reports and honest pricing.</p>
           <div class="review-reply-box">
@@ -1212,7 +1211,7 @@
             <span class="review-author">Brar Balli</span>
             <span class="review-time">2 days ago</span>
           </div>
-          <h4 class="review-headline">REGULAR CUSTOMER SINCE 2008</h4>
+          <h3 class="review-headline">REGULAR CUSTOMER SINCE 2008</h3>
           <p class="review-body">We are regular customers from 2008. Very good service, honest pricing, and they stand
             behind every machine sold. Best laptop experience in Punjab.</p>
           <div class="review-reply-box">
@@ -1242,7 +1241,7 @@
             <span class="review-author">Lovepreet Ramghariya</span>
             <span class="review-time">3 days ago</span>
           </div>
-          <h4 class="review-headline">BEST CHIP-LEVEL REPAIR &amp; GST BILL</h4>
+          <h3 class="review-headline">BEST CHIP-LEVEL REPAIR &amp; GST BILL</h3>
           <p class="review-body">Best price with GST Bill. Unmatched for after-sale service and chip-level motherboard
             repair in Sodhi Nagar. Got my dead ThinkPad motherboard fixed same day!</p>
           <div class="review-reply-box">
@@ -1272,7 +1271,7 @@
             <span class="review-author">Gurpreet Brar</span>
             <span class="review-time">4 days ago</span>
           </div>
-          <h4 class="review-headline">EXCELLENT CUSTOM PC BUILD</h4>
+          <h3 class="review-headline">EXCELLENT CUSTOM PC BUILD</h3>
           <p class="review-body">Got a custom liquid-cooled RTX 4070 rig built here. Flawless cable management, original
             warranties, stress-tested before handover. Truly professional.</p>
           <div class="review-reply-box">
@@ -1302,7 +1301,7 @@
             <span class="review-author">Harmanpreet Singh Gill</span>
             <span class="review-time">5 days ago</span>
           </div>
-          <h4 class="review-headline">GENUINE MACBOOK &amp; HONEST PRICING</h4>
+          <h3 class="review-headline">GENUINE MACBOOK &amp; HONEST PRICING</h3>
           <p class="review-body">Purchased a MacBook Air M2 for my college studies. They checked battery cycle count in front of me and transferred my data free of cost. Highly recommended in Moga.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1331,7 +1330,7 @@
             <span class="review-author">Davinder Kumar Sharma</span>
             <span class="review-time">1 week ago</span>
           </div>
-          <h4 class="review-headline">RELIABLE OFFICE IT &amp; MONITORS</h4>
+          <h3 class="review-headline">RELIABLE OFFICE IT &amp; MONITORS</h3>
           <p class="review-body">Supplied 8 Dell desktop setups and 144Hz IPS monitors for our accounting firm. Fast installation, proper GST input credit invoices, and immediate technical support.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1360,7 +1359,7 @@
             <span class="review-author">Simran Kaur</span>
             <span class="review-time">1 week ago</span>
           </div>
-          <h4 class="review-headline">EXCELLENT SERVICE &amp; GENUINE PARTS</h4>
+          <h3 class="review-headline">EXCELLENT SERVICE &amp; GENUINE PARTS</h3>
           <p class="review-body">My HP laptop screen broke right before my online exams. They replaced the IPS panel within 2 hours with original warranty. Very polite and knowledgeable staff.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1389,7 +1388,7 @@
             <span class="review-author">Manjinder Singh Dhillon</span>
             <span class="review-time">2 weeks ago</span>
           </div>
-          <h4 class="review-headline">BEST SECOND-HAND LAPTOPS</h4>
+          <h3 class="review-headline">BEST SECOND-HAND LAPTOPS</h3>
           <p class="review-body">Bought a ThinkPad T480 in pristine condition. Zero heating issues, genuine dual batteries with 8+ hours backup, and full diagnostic report provided. Best value in Punjab.</p>
           <div class="review-reply-box">
             <div class="review-reply-header">
@@ -1778,8 +1777,8 @@
 
   <div class="top-loader-bar" id="topLoaderBar"></div>
 
-  <script defer src="js/data.js?v=20261128-2"></script>
-  <script defer src="js/app.js?v=20261128-2"></script>
+  <script defer src="js/data.js?v=20261202-1"></script>
+  <script defer src="js/app.js?v=20261202-1"></script>
 </body>
 
 </html>

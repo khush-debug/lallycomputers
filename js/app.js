@@ -26,10 +26,16 @@ function normalizeCategory(cat) {
 /* ==========================================================================
    THEME SWITCHER
    ========================================================================== */
+function syncThemeMeta(theme) {
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute('content', theme === 'light' ? '#F4F4F6' : '#0D0D0F');
+}
+
 function toggleSiteTheme() {
   const current = document.documentElement.getAttribute('data-theme') || 'dark';
   const next = current === 'light' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', next);
+  syncThemeMeta(next);
   try { localStorage.setItem('lally_apple_theme', next); } catch (e) { }
 }
 
@@ -1492,7 +1498,7 @@ function fetchAndSyncGoogleSheet(csvUrl, isManual) {
   const badgeEl = document.getElementById('sheetSyncBadgeText');
   const indicatorEl = document.getElementById('sheetStatusIndicator');
 
-  if (statusEl && isManual) statusEl.innerHTML = '<span style="color:#3B82F6">Connecting to Google Sheets...</span>';
+  if (statusEl && isManual) statusEl.innerHTML = '<span style="color:var(--accent-text)">Connecting to Google Sheets...</span>';
 
   fetch(fetchUrl, { cache: 'no-store' })
     .then(res => {

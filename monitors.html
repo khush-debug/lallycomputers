@@ -9,7 +9,7 @@
     content="Shop brand-new 144Hz-165Hz gaming monitors, 2K/4K IPS Black creator displays, and curved ultrawides in Sodhi Nagar, Moga. Zero dead pixel inspection and 3-year brand warranties.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://lallycomputers.vercel.app/monitors.html">
-  <meta name="theme-color" content="#0B0D10">
+  <meta name="theme-color" content="#0D0D0F">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
@@ -25,8 +25,8 @@
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
 
-  <link rel="stylesheet" href="css/styles.css?v=20261128-1">
-  <link rel="stylesheet" href="css/product.css?v=20261128-1">
+  <link rel="stylesheet" href="css/styles.css?v=20261202-1">
+  <link rel="stylesheet" href="css/product.css?v=20261202-1">
 
   <script>
     (function () {
@@ -34,6 +34,8 @@
         var savedTheme = localStorage.getItem('lally_apple_theme');
         var theme = savedTheme ? savedTheme : 'dark';
         document.documentElement.setAttribute('data-theme', theme);
+        var tc = document.querySelector('meta[name="theme-color"]');
+        if (tc) tc.setAttribute('content', theme === 'light' ? '#F4F4F6' : '#0D0D0F');
       } catch (e) { }
     })();
   </script>
@@ -41,7 +43,7 @@
   <style>
     .monitors-page-hero {
       padding: 120px 0 48px;
-      background: linear-gradient(180deg, rgba(59, 130, 246, 0.05) 0%, rgba(11, 13, 16, 0) 100%);
+      background: linear-gradient(180deg, var(--accent-soft) 0%, transparent 100%);
       border-bottom: 1px solid var(--border-subtle);
     }
     .monitors-hero-inner {
@@ -65,7 +67,7 @@
       transition: color 0.15s ease;
     }
     .monitors-breadcrumbs a:hover {
-      color: var(--accent-blue);
+      color: var(--accent-text);
     }
     .monitors-hero-title {
       font-size: clamp(32px, 4.5vw, 52px);
@@ -92,7 +94,7 @@
       align-items: center;
       gap: 8px;
       padding: 8px 14px;
-      background: var(--bg-card);
+      background: var(--bg-surface-elevated);
       border: 1px solid var(--border-subtle);
       border-radius: 980px;
       font-size: 13px;
@@ -102,14 +104,14 @@
     .monitors-trust-pill svg {
       width: 16px;
       height: 16px;
-      color: var(--status-open);
+      color: var(--circuit-green);
       flex-shrink: 0;
     }
 
     /* Filters Bar */
     .monitors-controls-bar {
       padding: 24px 0;
-      background: var(--bg-card);
+      background: var(--bg-surface-elevated);
       border-bottom: 1px solid var(--border-subtle);
       position: sticky;
       top: 60px;
@@ -134,7 +136,7 @@
       align-items: center;
     }
     .filter-select {
-      background: var(--bg-dark);
+      background: var(--bg-main);
       border: 1px solid var(--border-subtle);
       color: var(--text-primary);
       padding: 8px 14px;
@@ -147,7 +149,7 @@
       transition: border-color 0.15s ease;
     }
     .filter-select:focus {
-      border-color: var(--accent-blue);
+      border-color: var(--accent);
     }
     .monitors-search-box {
       position: relative;
@@ -155,7 +157,7 @@
     }
     .monitors-search-input {
       width: 100%;
-      background: var(--bg-dark);
+      background: var(--bg-main);
       border: 1px solid var(--border-subtle);
       color: var(--text-primary);
       padding: 8px 14px 8px 36px;
@@ -166,7 +168,7 @@
       transition: border-color 0.15s ease;
     }
     .monitors-search-input:focus {
-      border-color: var(--accent-blue);
+      border-color: var(--accent);
     }
     .monitors-search-icon {
       position: absolute;
@@ -182,7 +184,7 @@
     /* Product Grid Section */
     .monitors-grid-section {
       padding: 48px 0 80px;
-      background: var(--bg-dark);
+      background: var(--bg-main);
     }
     .monitors-grid-inner {
       max-width: 1240px;
@@ -201,7 +203,7 @@
     /* 4-Point Guarantee Banner */
     .monitors-guarantee-section {
       padding: 64px 0;
-      background: var(--bg-card);
+      background: var(--bg-surface);
       border-top: 1px solid var(--border-subtle);
       border-bottom: 1px solid var(--border-subtle);
     }
@@ -221,7 +223,7 @@
       gap: 24px;
     }
     .guarantee-card {
-      background: var(--bg-dark);
+      background: var(--bg-surface-elevated);
       border: 1px solid var(--border-subtle);
       border-radius: 12px;
       padding: 24px;
@@ -233,11 +235,11 @@
       width: 44px;
       height: 44px;
       border-radius: 10px;
-      background: rgba(59, 130, 246, 0.1);
+      background: var(--accent-soft);
       display: flex;
       align-items: center;
       justify-content: center;
-      color: var(--accent-blue);
+      color: var(--accent-text);
     }
     .guarantee-icon-wrap svg {
       width: 22px;
@@ -276,7 +278,7 @@
         <ul class="nav-links">
           <li><a href="index.html#featured" style="color:var(--text-secondary);font-size:14px;font-weight:500;padding:8px 10px;text-decoration:none;">Used Laptops</a></li>
           <li><a href="index.html#featuredNewLaptops" style="color:var(--text-secondary);font-size:14px;font-weight:500;padding:8px 10px;text-decoration:none;">New Laptops</a></li>
-          <li><a href="monitors.html" style="color:var(--accent-blue);font-size:14px;font-weight:600;padding:8px 10px;text-decoration:none;">Monitors</a></li>
+          <li><a href="monitors.html" style="color:var(--accent-text);font-size:14px;font-weight:600;padding:8px 10px;text-decoration:none;">Monitors</a></li>
           <li><a href="index.html#lineup" style="color:var(--text-secondary);font-size:14px;font-weight:500;padding:8px 10px;text-decoration:none;">Custom PCs</a></li>
           <li><a href="index.html#why" style="color:var(--text-secondary);font-size:14px;font-weight:500;padding:8px 10px;text-decoration:none;">Testing Lab</a></li>
           <li><a href="index.html#visit" style="color:var(--text-secondary);font-size:14px;font-weight:500;padding:8px 10px;text-decoration:none;">Store Location</a></li>
@@ -467,7 +469,7 @@
         <div>
           <div style="font-weight:700;font-size:18px;color:var(--text-primary);margin-bottom:6px;">Lally Computers</div>
           <div style="font-size:13px;color:var(--text-secondary);">Supreme Infosys &middot; 5-A, Sodhi Nagar, Moga, Punjab 142001</div>
-          <div style="font-size:13px;color:var(--text-secondary);margin-top:4px;">Direct Phone: <a href="tel:+919872010193" style="color:var(--accent-blue);text-decoration:none;">+91-98720-10193</a></div>
+          <div style="font-size:13px;color:var(--text-secondary);margin-top:4px;">Direct Phone: <a href="tel:+919872010193" style="color:var(--accent-text);text-decoration:none;">+91-98720-10193</a></div>
         </div>
         <div style="display:flex;gap:12px;align-items:center;">
           <a class="btn-primary-blue" href="https://wa.me/919872010193?text=Hi%20Lally%20Computers%2C%20I%20am%20interested%20in%20buying%20a%20monitor." target="_blank" rel="noopener">WhatsApp Us &rarr;</a>
@@ -481,7 +483,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="js/data.js?v=20261128-1"></script>
+  <script src="js/data.js?v=20261202-1"></script>
   <script>
     (function() {
       'use strict';
